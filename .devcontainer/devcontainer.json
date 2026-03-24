@@ -1,0 +1,26 @@
+{
+  "name": "vla-moveit-jazzy",
+  "image": "ninhnt/vla-moveit-jazzy",
+  // "build": {
+  //   "dockerfile": "../Dockerfile",
+  //   "context": ".."
+  // },
+  "overrideCommand": false,
+  "init": true,
+  "forwardPorts": [5900],
+  "runArgs": [
+    "--shm-size=2g"
+  ],
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "ms-iot.vscode-ros",
+        "ms-azuretools.vscode-docker"
+      ]
+    }
+  },
+  "postCreateCommand": "bash ros_setup.sh",
+  "shutdownAction": "stopContainer"
+}

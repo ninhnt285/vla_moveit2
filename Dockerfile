@@ -22,6 +22,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 RUN apt-get update && apt-get install -y --no-install-recommends \
     ros-jazzy-moveit \
     ros-jazzy-moveit-py \
+    ros-jazzy-moveit-configs-utils \
     ros-jazzy-joint-state-publisher \
     ros-jazzy-joint-state-publisher-gui \
     ros-jazzy-robot-state-publisher \

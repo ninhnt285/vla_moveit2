@@ -1,13 +1,15 @@
 {
   "name": "vla-moveit-jazzy",
-  "image": "ninhnt/vla-moveit-jazzy",
-  // "build": {
-  //   "dockerfile": "../Dockerfile",
-  //   "context": ".."
-  // },
+  // "image": "ninhnt/vla-moveit-jazzy",
+  "build": {
+    "dockerfile": "../Dockerfile",
+    "context": ".."
+  },
   "overrideCommand": false,
   "init": true,
-  "forwardPorts": [5900],
+  "forwardPorts": [
+    5900
+  ],
   "runArgs": [
     "--shm-size=2g"
   ],
